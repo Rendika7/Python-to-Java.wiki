@@ -1,28 +1,22 @@
 # **Wiki Navigation**
 
-### **🚀 Getting Started**
-- [Introduction](https://github.com/yourrepo/wiki/Introduction)
-- [Installation Guide](https://github.com/yourrepo/wiki/Installation-Guide)
-- [Setup & Configuration](https://github.com/yourrepo/wiki/Setup-Configuration)
+### 🏡 [Home](Home)
 
-### **📖 Tutorials**
-- [Java vs Python: Key Differences](https://github.com/yourrepo/wiki/Java-vs-Python)
-- [Basic Java Programming](https://github.com/yourrepo/wiki/Basic-Java-Programming)
-- [Basic Python Programming](https://github.com/yourrepo/wiki/Basic-Python-Programming)
-- [Working with Data Structures](https://github.com/yourrepo/wiki/Data-Structures-Tutorial)
-
-### **🔬 Deep Dive**
-- [Java for Enterprise Development](https://github.com/yourrepo/wiki/Java-Enterprise)
-- [Python for Data Science](https://github.com/yourrepo/wiki/Python-Data-Science)
-- [Comparing Java & Python Performance](https://github.com/yourrepo/wiki/Java-vs-Python-Performance)
-  
-### **🛠️ Tools & Libraries**
-- [Popular Java Libraries](https://github.com/yourrepo/wiki/Java-Libraries)
-- [Popular Python Libraries](https://github.com/yourrepo/wiki/Python-Libraries)
+### **🛠️ Comparisons**
+- [What is Java?? Let's Compare with Python Code](WHAT-IS-JAVA??-LET'S-COMPARE-WITH-PYTHON-CODE)
 
 ### **💻 Code Examples**
-- [Java Code Examples](https://github.com/yourrepo/wiki/Java-Code-Examples)
-- [Python Code Examples](https://github.com/yourrepo/wiki/Python-Code-Examples)
+- [Hello World in Java and Python](WHAT-IS-JAVA??-LET'S-COMPARE-WITH-PYTHON-CODE#1-program-to-print-hello-world)
+- [Arithmetic Operators in Java and Python](WHAT-IS-JAVA??-LET'S-COMPARE-WITH-PYTHON-CODE#2-operator-aritmatika-java-vs-python)
+- [Logical Operators in Java and Python](WHAT-IS-JAVA??-LET'S-COMPARE-WITH-PYTHON-CODE#3-logical-operator-java-vs-python)
+- [Data Types in Java and Python](WHAT-IS-JAVA??-LET'S-COMPARE-WITH-PYTHON-CODE#4-tipe-data)
+- [Data Structures in Java and Python](WHAT-IS-JAVA??-LET'S-COMPARE-WITH-PYTHON-CODE#5-struktur-data)
+- [Functions in Java and Python](WHAT-IS-JAVA??-LET'S-COMPARE-WITH-PYTHON-CODE#6-how-to-write-function)
+- [Loops in Java and Python](WHAT-IS-JAVA??-LET'S-COMPARE-WITH-PYTHON-CODE#7-perulangan-looping)
+- [Conditionals in Java and Python](WHAT-IS-JAVA??-LET'S-COMPARE-WITH-PYTHON-CODE#8-percabangan-conditionals)
+- [Error Handling in Java and Python](WHAT-IS-JAVA??-LET'S-COMPARE-WITH-PYTHON-CODE#9-error-handling)
+- [Classes in Java and Python](WHAT-IS-JAVA??-LET'S-COMPARE-WITH-PYTHON-CODE#10-class)
+
   
 ### **📚 Resources**
 - [References](https://github.com/yourrepo/wiki/References)
