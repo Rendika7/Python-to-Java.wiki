@@ -67,12 +67,11 @@ Ultimately, choose **Java** for performance-critical, large-scale systems, and *
 
 # Java vs. Python: in Code Perspective
 
-## 1. Program to Print Hello World
 Berikut adalah perbedaan kode antara **Java** dan **Python** untuk berbagai konsep dasar:
 
 ---
 
-### 1. **Print**
+### 1. **Program to Print Hello World**
 
 - **Java:**
   ```java
@@ -90,7 +89,7 @@ Berikut adalah perbedaan kode antara **Java** dan **Python** untuk berbagai kons
 
 ---
 
-### 2. **Operator**
+### 2. **Operator Aritmatika java vs python**
 
 - **Java:**
   ```java
@@ -116,7 +115,69 @@ Berikut adalah perbedaan kode antara **Java** dan **Python** untuk berbagai kons
 
 ---
 
-### 3. **Tipe Data**
+### 3. **Logical Operator Java vs Python**
+
+| Operator | Name         | Description                                     | Example                    |
+|----------|--------------|-------------------------------------------------|----------------------------|
+| &&     | Logical and   | Returns true if both statements are true        | x < 5 && x < 10          |
+| ||     | Logical or    | Returns true if one of the statements is true   | x < 5 || x < 4           |
+| !      | Logical not   | Reverses the result, returns false if true      | !(x < 5 && x < 10)       |
+
+- **Java:**
+  ```java
+  public class LogicalOperators {
+      public static void main(String[] args) {
+          // Variables
+          boolean a = true;
+          boolean b = false;
+
+          // AND operator (&&)
+          System.out.println("a && b: " + (a && b));  // false
+
+          // OR operator (||)
+          System.out.println("a || b: " + (a || b));  // true
+
+          // NOT operator (!)
+          System.out.println("!a: " + (!a));  // false
+          System.out.println("!b: " + (!b));  // true
+
+          // Combining logical operators
+          System.out.println("a || (a && b): " + (a || (a && b)));  // true
+          System.out.println("(a && !b) || (b || a): " + ((a && !b) || (b || a)));  // true
+      }
+  }
+  ```
+
+| Operator | Description                                  | Example                        |
+|----------|----------------------------------------------|--------------------------------|
+| and    | Returns True if both statements are true     | x < 5 and x < 10             |
+| or     | Returns True if one of the statements is true| x < 5 or x < 4               |
+| not    | Reverses the result, returns False if true   | not(x < 5 and x < 10)        |
+
+- **Python:**
+  ```python
+  # Variables
+  a = True
+  b = False
+
+  # AND operator (and)
+  print("a and b:", a and b)  # False
+
+  # OR operator (or)
+  print("a or b:", a or b)  # True
+
+  # NOT operator (not)
+  print("not a:", not a)  # False
+  print("not b:", not b)  # True
+
+  # Combining logical operators
+  print("a or (a and b):", a or (a and b))  # True
+  print("(a and not b) or (b or a):", (a and not b) or (b or a))  # True
+  ```
+
+---
+
+### 4. **Tipe Data**
 
 - **Java:**
   ```java
@@ -138,7 +199,7 @@ Berikut adalah perbedaan kode antara **Java** dan **Python** untuk berbagai kons
 
 ---
 
-### 4. **Struktur Data**
+### 5. **Struktur Data**
 
 - **Java:**
   ```java
@@ -170,7 +231,7 @@ Berikut adalah perbedaan kode antara **Java** dan **Python** untuk berbagai kons
 
 ---
 
-### 5. **Fungsi**
+### 6. **How to write Function**
 
 - **Java:**
   ```java
@@ -195,7 +256,7 @@ Berikut adalah perbedaan kode antara **Java** dan **Python** untuk berbagai kons
 
 ---
 
-### 6. **Perulangan (Looping)**
+### 7. **Perulangan (Looping)**
 
 - **Java:**
   ```java
@@ -223,7 +284,7 @@ Berikut adalah perbedaan kode antara **Java** dan **Python** untuk berbagai kons
 
 ---
 
-### 7. **Percabangan (Conditionals)**
+### 8. **Percabangan (Conditionals)**
 
 - **Java:**
   ```java
@@ -250,7 +311,7 @@ Berikut adalah perbedaan kode antara **Java** dan **Python** untuk berbagai kons
 
 ---
 
-### 8. **Error Handling**
+### 9. **Error Handling**
 
 - **Java:**
   ```java
@@ -275,7 +336,7 @@ Berikut adalah perbedaan kode antara **Java** dan **Python** untuk berbagai kons
 
 ---
 
-### 9. **Class**
+### 10. **Class**
 
 - **Java:**
   ```java
@@ -316,4 +377,3 @@ Berikut adalah perbedaan kode antara **Java** dan **Python** untuk berbagai kons
 
 ---
 
-Itulah perbedaan dasar antara Java dan Python untuk konsep-konsep umum dalam pemrograman.
